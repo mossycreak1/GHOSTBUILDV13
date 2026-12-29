@@ -5,6 +5,7 @@
   "name": "Ghostbuilds v12",
   "description": "Upload schematic files, load them from a menu and see them as real blocks fixed in the world (client-side only).",
   "authors": [],
+  "icon": "assets//icon.png"
   "license": "MIT",
   "environment": "client",
   "mixins": ["schematicmod.mixins.json"],
